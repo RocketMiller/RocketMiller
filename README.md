@@ -1,16 +1,31 @@
-## Hi there 👋
+# Greetings, I'm RocketMiller
 
-<!--
-**RocketMiller/RocketMiller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · R
 
-Here are some ideas to get you started:
+I'm a mobile developer. There is no place like ~. Writing from Delft.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 📍 Based in Delft
+- 🎯 Interested in Linux and testing
+- 🔭 Currently building a home lab setup
+- 🌱 Learning Hindi and German
+
+## Away from the keyboard
+
+- Into trail running and tennis
+- Will happily debate editor themes
+
+## Right now
+
+- 🔨 Building a browser extension
+- 🧪 Exploring Python
+- 📚 Learning C# and Java
+
+## Curious about
+
+- Linux
+- testing
+- automation
+
+_That's all for now — have a great day._
